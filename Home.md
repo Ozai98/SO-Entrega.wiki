@@ -8,7 +8,7 @@
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 Requerimientos de Negocio
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2 Requerimientos de Usuario
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3 Casos de uso
-###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Diagrama de Casos de uso
+###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Diagrama de Casos de uso
 ### 4. Diagrama de funcionamiento de la aplicación 
 ### 6. Diseño e implementación
 ### 7. Manual de uso de la aplicación
