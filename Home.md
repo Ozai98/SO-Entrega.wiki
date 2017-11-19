@@ -1,1 +1,1 @@
-Welcome to the SO-Entrega wiki!
+Wiki del Proyecto de Sistemas Operativos.
