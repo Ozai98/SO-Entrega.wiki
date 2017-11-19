@@ -6,9 +6,9 @@
 ### [2. Generalidades](https://github.com/Ozai98/SO-Entrega/wiki/2.-Generalidades)
 ### [3. Requerimientos de Negocio y Usuario](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-negocio-y-usuario)
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1 Requerimientos de Negocio](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#31-requerimientos-de-negocio)
-###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2 Requerimientos de Usuario
-###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3 Casos de uso
-###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Diagrama de Casos de uso
+###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2 Requerimientos de Usuario](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#32-requerimientos-de-usuario)
+###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.3 Casos de uso](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#33-casos-de-uso)
+###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.3.1 Diagrama de Casos de uso](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#331-diagrama-de-casos-de-uso)
 ### 4. Diagrama de funcionamiento de la aplicación 
 ### 6. Diseño e implementación
 ### 7. Manual de uso de la aplicación
