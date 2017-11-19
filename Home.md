@@ -5,7 +5,7 @@
 ### **[1. Introducción](https://github.com/Ozai98/SO-Entrega/wiki/1.-Introducci%C3%B3n)**
 ### [2. Generalidades](https://github.com/Ozai98/SO-Entrega/wiki/2.-Generalidades)
 ### [3. Requerimientos de Negocio y Usuario](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-negocio-y-usuario)
-###  3.1 Requerimientos de Negocio
+###  **3.1 Requerimientos de Negocio**
 ###   3.2 Requerimientos de Usuario
 ###  3.3 Casos de uso
 ###  3.3.1 Diagrama de Casos de uso
