@@ -1,6 +1,6 @@
 # Software Cliente-Servidor para la Gestión de una Veterinaria
 
-## Contenidos
+## Contenido
 
 ### [1. Introducción](https://github.com/Ozai98/SO-Entrega/wiki/1.-Introducci%C3%B3n)
 ### [2. Generalidades](https://github.com/Ozai98/SO-Entrega/wiki/2.-Generalidades)
