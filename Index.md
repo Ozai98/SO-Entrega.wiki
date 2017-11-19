@@ -2,7 +2,7 @@
 
 ## Contenidos
 
-### [1.Introducción](https://github.com/Ozai98/SO-Entrega/wiki/1.-Introducci%C3%B3n)
+### [1. Introducción](https://github.com/Ozai98/SO-Entrega/wiki/1.-Introducci%C3%B3n)
 ### 2. Generalidades
 ### 3. Requerimientos de negocio y usuario
 ### 4. Diagrama de funcionamiento de la aplicación 
