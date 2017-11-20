@@ -1,4 +1,4 @@
-# Software Cliente-Servidor para la Gestión de una Veterinaria
+# [Documentación] Software Cliente-Servidor para la Gestión de una Veterinaria
 
 ## Contenido
 
