@@ -10,7 +10,7 @@
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.3 Casos de uso](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#33-casos-de-uso)
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.3.1 Diagrama de Casos de uso](https://github.com/Ozai98/SO-Entrega/wiki/3.-Requerimientos-de-Negocio-y-Usuario#331-diagrama-de-casos-de-uso)
 ### [4. Comunicación Cliente-Servidor](https://github.com/Ozai98/SO-Entrega/wiki/4.-Comunicaci%C3%B3n-Cliente-Servidor)
-###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.1 Fundamentos]
+###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.1 Fundamentos](https://github.com/Ozai98/SO-Entrega/wiki/4.-Comunicaci%C3%B3n-Cliente-Servidor#41-fundamentos)
 ###  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.2 Diagrama de Comunicación]
 ### 6. Diseño e implementación
 ### 7. Manual de uso de la aplicación
