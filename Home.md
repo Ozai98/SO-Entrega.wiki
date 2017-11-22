@@ -14,4 +14,4 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[4.2 Diagrama de Comunicación](https://github.com/Ozai98/SO-Entrega/wiki/4.-Comunicaci%C3%B3n-Cliente-Servidor#42-diagrama-de-comunicaci%C3%B3n)
 ### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[6. Diseño e implementación](https://github.com/Ozai98/SO-Entrega/wiki/6.-Diseño-e-implementación) 
 ### [7. Manual de uso de la aplicación](https://github.com/Ozai98/SO-Entrega/wiki/7.-Manual-de-uso-de-la-aplicaci%C3%B3n)
-### 8. Descarga del software
+### [8. Descarga del software](https://github.com/Ozai98/SO-Entrega/wiki/8.-Descarga-del-software)
